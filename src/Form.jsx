@@ -75,22 +75,19 @@ console.log((10*20/100)*100);
       </div>
       <div  className=" flex items-center justify-center ">
         <div  className="w-90 shadow-xl px-2 py-2  mt-13   ">
-          <label htmlFor="name"> Name  </label>
-    <input type="text"   value={name}  className="mx-2 my-5  border-1  rounded-lg   "  onChange={(e)=>{
+    <input type="text"   value={name}  className="mx-2 my-5   "  onChange={(e)=>{
      setname(e.target.value)
-    }}  placeholder="Enter Name"  id="name" maxLength={7}  />
+    }}  placeholder="Enter Name"   maxLength={7}  />
     <div>
-    <label htmlFor="tel">Phone</label>
-    <input type='tel'  className="mx-2 my-3 border-1  rounded-lg  "  value={Phone} onChange={(e)=>{
+    <input type='tel'  className="mx-2 my-3  "  value={Phone} onChange={(e)=>{
        setPhone(e.target.value);
-    }} placeholder="Mobile no." id="tel"  maxLength={10} />
+    }} placeholder="Mobile no."   maxLength={10} />
 
     </div>
-    <label htmlFor="Addres">Address</label>
-     <input type="text"  className="mx-2 my-5 border-1 rounded-lg  "  onChange={(e)=>{
+     <input type="text"  className="mx-2 my-5   "  onChange={(e)=>{
             setAddress(e.target.value)
         
-     }} placeholder="Address" maxLength={15} name="" id="Addres" />
+     }} placeholder="Address" maxLength={15} name=""  />
 
      <select name="" id="" className="mx-2 my-5     text-black" value={s} onChange={(e)=>{
     sets(e.target.value)
