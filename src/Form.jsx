@@ -69,24 +69,30 @@ console.log((10*20/100)*100);
 
   
     return <>
-    <div>
+          <div>
       <div   className="absolute left-90 max-[1100px]:left-50  max-md:left-70 top-40">
              <Link to='/'  className="bg-blue-500 rounded-lg px-2 py-2 font-bold  max-md:text-xs  text-white">⮜ Back</Link>
       </div>
       <div  className=" flex items-center justify-center ">
         <div  className="w-90 shadow-xl px-2 py-2  mt-13   ">
-    <input type="text"   value={name}  className="mx-2 my-5  text-black"  onChange={(e)=>{
+          <label htmlFor="name"> Name  </label>
+    <input type="text"   value={name}  className="mx-2 my-5  border-1  rounded-lg   "  onChange={(e)=>{
      setname(e.target.value)
-    }}  placeholder="Name" maxLength={7}  />
-    <input type='tel'  className="mx-2 my-3   text-black"  value={Phone} onChange={(e)=>{
+    }}  placeholder="Enter Name"  id="name" maxLength={7}  />
+    <div>
+    <label htmlFor="tel">Phone</label>
+    <input type='tel'  className="mx-2 my-3 border-1  rounded-lg  "  value={Phone} onChange={(e)=>{
        setPhone(e.target.value);
-    }} placeholder="Mobile no." maxLength={10} />
-     <input type="text"  className="mx-2 my-5  text-black"  onChange={(e)=>{
+    }} placeholder="Mobile no." id="tel"  maxLength={10} />
+
+    </div>
+    <label htmlFor="Addres">Address</label>
+     <input type="text"  className="mx-2 my-5 border-1 rounded-lg  "  onChange={(e)=>{
             setAddress(e.target.value)
         
-     }} placeholder="Address" maxLength={15} name="" id="" />
+     }} placeholder="Address" maxLength={15} name="" id="Addres" />
 
-     <select name="" id="" className="mx-2 my-5" value={s} onChange={(e)=>{
+     <select name="" id="" className="mx-2 my-5     text-black" value={s} onChange={(e)=>{
     sets(e.target.value)
      }}  >
           <option  >Select-fees</option>
@@ -95,12 +101,13 @@ console.log((10*20/100)*100);
         <option value={fee3}>3-Month</option>
         <option value={fee5}>5-Month</option>
      </select>
-     <input type='number'  className="font-semibold mx-2 my-5   text-gray-500" disabled value={s} readOnly placeholder='  Amount' />
+     <input type='number'  className="font-semibold mx-2 my-5  text-black  " disabled value={s} readOnly placeholder='  Amount' />
     <input className="bg-gray-300 font-semibold px-2 w-34  mx-2 my-5" type="file" onChange={imghandle}    name="" id="" />
      <button  onClick={handle}  className="mx-2 my-5 bg-blue-500 rounded-lg px-2 py-2 font-bold text-white  text-sm" >Add-User</button>
              </div>
            </div>
          </div>
+
     </>
 }
 export default Form;
