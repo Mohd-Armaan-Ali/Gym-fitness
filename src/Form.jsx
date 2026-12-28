@@ -69,13 +69,12 @@ console.log((10*20/100)*100);
 
   
     return <>
-          <div>
+    <div>
       <div   className="absolute left-90 max-[1100px]:left-50  max-md:left-70 top-40">
              <Link to='/'  className="bg-blue-500 rounded-lg px-2 py-2 font-bold  max-md:text-xs  text-white">⮜ Back</Link>
       </div>
       <div  className=" flex items-center justify-center ">
         <div  className="w-90 shadow-xl px-2 py-2  mt-13   ">
-<<<<<<< HEAD
           <label htmlFor="name"> Name  </label>
     <input type="text"   value={name}  className="mx-2 my-5  border-1  rounded-lg   "  onChange={(e)=>{
      setname(e.target.value)
@@ -92,21 +91,6 @@ console.log((10*20/100)*100);
             setAddress(e.target.value)
         
      }} placeholder="Address" maxLength={15} name="" id="Addres" />
-=======
-    <input type="text"   value={name}  className="mx-2 my-5   "  onChange={(e)=>{
-     setname(e.target.value)
-    }}  placeholder="Enter Name"   maxLength={7}  />
-    <div>
-    <input type='tel'  className="mx-2 my-3  "  value={Phone} onChange={(e)=>{
-       setPhone(e.target.value);
-    }} placeholder="Mobile no."   maxLength={10} />
-
-    </div>
-     <input type="text"  className="mx-2 my-5   "  onChange={(e)=>{
-            setAddress(e.target.value)
-        
-     }} placeholder="Address" maxLength={15} name=""  />
->>>>>>> 6bc9ff6dd0b6f3ae7fb86effe8fcd866d1c70397
 
      <select name="" id="" className="mx-2 my-5     text-black" value={s} onChange={(e)=>{
     sets(e.target.value)
@@ -123,7 +107,6 @@ console.log((10*20/100)*100);
              </div>
            </div>
          </div>
-
     </>
 }
 export default Form;
