@@ -75,13 +75,13 @@ console.log((10*20/100)*100);
       </div>
       <div  className=" flex items-center justify-center ">
         <div  className="w-90 shadow-xl px-2 py-2  mt-13   ">
-    <input type="text"   value={name}  className="mx-2 my-5"  onChange={(e)=>{
+    <input type="text"   value={name}  className="mx-2 my-5  text-black"  onChange={(e)=>{
      setname(e.target.value)
     }}  placeholder="Name" maxLength={7}  />
-    <input type='tel'  className="mx-2 my-3"  value={Phone} onChange={(e)=>{
+    <input type='tel'  className="mx-2 my-3   text-black"  value={Phone} onChange={(e)=>{
        setPhone(e.target.value);
     }} placeholder="Mobile no." maxLength={10} />
-     <input type="text"  className="mx-2 my-5"  onChange={(e)=>{
+     <input type="text"  className="mx-2 my-5  text-black"  onChange={(e)=>{
             setAddress(e.target.value)
         
      }} placeholder="Address" maxLength={15} name="" id="" />
