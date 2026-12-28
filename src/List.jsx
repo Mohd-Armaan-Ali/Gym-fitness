@@ -3,7 +3,7 @@ import { createContext, useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 export const contextapi = createContext()
 export function Showdisplay({children}) {
-  const [users, setusers] = useState(JSON.parse(localStorage.getItem('user')))
+  const [users, setusers] = useState(JSON.parse(localStorage.getItem('user'))||[])
   const deleteitem = (id) => {
     const d = users.filter((item) => {
       return item.id !== id
